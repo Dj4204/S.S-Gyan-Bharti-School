@@ -1,0 +1,86 @@
+.public-container {
+  padding: 80px 20px;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+}
+
+.public-header {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.public-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #facc15;
+}
+
+.public-header p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #e2e8f0;
+}
+
+/* Section Box */
+.public-section {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  margin-bottom: 40px;
+}
+
+.public-section h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #facc15;
+  margin-bottom: 20px;
+}
+
+/* Row */
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #facc15;
+}
+
+.detail-value {
+  color: #f1f5f9;
+}
+
+.detail-link {
+  color: #38bdf8;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.detail-link:hover {
+  color: #0ea5e9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .detail-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
